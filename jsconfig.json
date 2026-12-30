@@ -1,6 +1,8 @@
 {
   "compilerOptions": {
-    "baseUrl": "./src",
+    "paths": {
+      "*": ["./src/*"]
+    },
     "checkJs": true,
     "jsx": "react",
     "skipLibCheck": true
